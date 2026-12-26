@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Warm Evening logo: a flame in an arched window">
+  <path d="M10 60V30C10 18 24 14 32 3c8 11 22 15 22 27v30z" fill="#6d2238"/>
+  <path d="M15 55V31c0-9 11-12 17-20 6 8 17 11 17 20v24z" fill="none" stroke="#d9a857" stroke-width="2"/>
+  <path d="M32 18c3 9 10 13 10 22a10 10 0 0 1-20 0c0-7 8-12 10-22z" fill="#f4b860"/>
+  <path d="M32 32c1.500 4 5 6 5 10a5 5 0 0 1-10 0c0-4 4-6 5-10z" fill="#fff3d6"/>
+</svg>

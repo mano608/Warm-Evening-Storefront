@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Warm Evening store</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Warm Evening is a student-made demo store for scented candles and home fragrance.">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gloock&family=Instrument+Sans:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <a class="brand" href="#store"><img src="logo.svg" alt="" width="44" height="44"><span>Warm Evening</span></a>
+  <nav aria-label="Main">
+    <a href="#shop" data-nav="store">Shop</a>
+    <a href="#story" data-nav="store">Our story</a>
+    <a href="#marketer" data-nav="marketer">Marketer page</a>
+  </nav>
+  <button id="openCart" class="cartbtn" type="button">Cart <b id="cartCount">0</b></button>
+</header>
+
+<!-- ==================== STORE ==================== -->
+<main id="store" class="view">
+  <section class="hero band">
+    <div>
+      <h1>Light one.<br>Stay a while.</h1>
+      <p id="heroLine"></p>
+      <p class="row"><a class="btn almond" href="#shop">Shop the collection</a><a class="btn ghost" href="#story">Our four evenings</a></p>
+    </div>
+    <img src="hero.jpg" width="2600" height="1000" alt="Four Warm Evening candle jars with jasmine, tangerines and a seashell in front of a wine red curtain">
+  </section>
+
+  <section class="flash band" id="flash" aria-labelledby="flashTitle">
+    <div>
+      <h2 id="flashTitle">Flash sale: 20% off</h2>
+      <p id="flashText"></p>
+    </div>
+    <div class="clock" role="timer" aria-label="Time left in the flash sale">
+      <span><b id="cdH">00</b>hours</span><span><b id="cdM">00</b>minutes</span><span><b id="cdS">00</b>seconds</span>
+    </div>
+  </section>
+
+  <section class="band" id="featured">
+    <h2 id="featTitle"></h2>
+    <p id="featText"></p>
+    <div id="featGrid" class="grid four"></div>
+  </section>
+
+  <section class="band shop" id="shop">
+    <div class="split">
+      <h2>All products</h2>
+      <div class="chips" id="filters" role="group" aria-label="Filter products"></div>
+    </div>
+    <p>Use code <b>GLOW10</b> in your cart for 10% off. Shipping is free from Rs.&nbsp;5,000.</p>
+    <div id="shopGrid" class="grid four"></div>
+  </section>
+
+  <section class="band rewards" id="rewards">
+    <div>
+      <h2>Join the list, get 15% off</h2>
+      <p>Sign up with your email to unlock a welcome code for your first order and 100 loyalty points.</p>
+      <form id="signup" novalidate>
+        <label for="email">Email address</label>
+        <div class="row"><input id="email" type="email" autocomplete="email" placeholder="you@example.com"><button class="btn almond" type="submit">Sign up</button></div>
+        <p id="signupMsg" class="msg" role="status"></p>
+      </form>
+    </div>
+    <div class="points">
+      <h2>Loyalty points</h2>
+      <p class="big"><span id="ptsBalance">0</span> points</p>
+      <p>Earn 5 points for every Rs. 100 you spend. Each point takes Rs.&nbsp;1 off a later order. Turn them on in your cart.</p>
+    </div>
+  </section>
+
+  <section class="story" id="story">
+    <img src="story.jpg" width="1200" height="1000" loading="lazy" alt="Four candle jars, one in each of four arched windows, with jasmine, fern, a seashell and a tangerine">
+    <div>
+      <h2>Four evenings, four cities</h2>
+      <p>Every place has an hour when it smells most like itself. We picked four and made a candle for each one, with its own city and its own hour.</p>
+      <ul>
+        <li><b>Lahore, 7 pm.</b> Jasmine garlands sold at the traffic lights.</li>
+        <li><b>Islamabad, 5 pm.</b> Wet earth when the first monsoon rain reaches the hills.</li>
+        <li><b>Karachi, 6 pm.</b> Salt air on the walk along the beach.</li>
+        <li><b>Sargodha, 4 pm.</b> Kinnow peeled in the winter sun.</li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<!-- ==================== MARKETER PAGE ==================== -->
+<main id="marketer" class="view" hidden>
+  <section class="band mhead">
+    <div>
+      <h1>Marketer page</h1>
+      <p>The plan behind the store: who we sell to, how we promote, how big we are and who we team up with.</p>
+      <p class="jump"><a href="#personas">Personas</a><a href="#planner">Promotion planner</a><a href="#share">Market share</a><a href="#partners">Partners</a></p>
+    </div>
+    <dl class="sheet">
+      <div><dt>Brand name</dt><dd>Warm Evening</dd></div>
+      <div><dt>Logo</dt><dd><img src="logo.svg" alt="Warm Evening logo" width="52" height="52"> A flame in an arched window.</dd></div>
+      <div><dt>Slogan</dt><dd>Light one. Stay a while.</dd></div>
+      <div><dt>Target customer</dt><dd>University students and young professionals, 18 to 30, in Pakistan’s big cities, who want a calm evening at home or a thoughtful gift that does not cost too much.</dd></div>
+    </dl>
+  </section>
+
+  <section class="band" id="personas">
+    <h2>Customer personas</h2>
+    <p>One persona for each type of market segmentation. Choose a card and the store’s featured products change to suit that customer.</p>
+    <div id="personaGrid" class="grid four"></div>
+    <div id="personaNow" class="now" role="status"></div>
+  </section>
+
+  <section class="band wash" id="planner">
+    <h2>Promotion planner</h2>
+    <p>The six promotion tools. Above-the-line (ATL) uses mass media to reach a broad, untargeted audience and build awareness. Below-the-line (BTL) uses direct channels to reach chosen customers and turn them into buyers. Edit any plan and it saves in this browser.</p>
+    <div id="budget" class="budget"></div>
+    <div id="planGrid" class="grid three"></div>
+    <p class="row"><button class="btn line" id="planReset" type="button">Reset planner</button></p>
+    <h3>Flash sale control</h3>
+    <p>The sale normally runs until midnight. Use the one-minute run to watch prices go back to normal when the clock reaches zero.</p>
+    <p class="row"><button class="btn line" id="flash1" type="button">Run for 1 minute</button><button class="btn line" id="flashDay" type="button">Run until midnight</button> <span id="flashNow" role="status"></span></p>
+  </section>
+
+  <section class="band" id="share">
+    <h2>Market share calculator</h2>
+    <p>Market share = company’s total sales ÷ industry’s total sales × 100. Use the same time period for both. The starting figures are samples, not real sales.</p>
+    <div class="calc">
+      <form id="shareForm" onsubmit="return false"></form>
+      <div>
+        <p class="big" id="shareBig"></p>
+        <p id="shareLine" role="status"></p>
+        <div id="shareChart" class="bars"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band dark" id="partners">
+    <h2>Cross promotion partners</h2>
+    <p>Three brands that share our customers but do not sell what we sell, so each side can promote the other without losing a sale. GIVE &amp; GET and FocusMate are our group’s own projects from Assignments 1 and 2, and Roll No. 7 Chai is invented. These are planned ideas, not signed agreements.</p>
+    <div id="partnerGrid" class="grid three"></div>
+  </section>
+</main>
+
+<footer class="band">
+  <p><b>Warm Evening</b><br>Light one. Stay a while.</p>
+  <p>A Section C-10 student project for Innovation &amp; Entrepreneurship, Assignment 3 of 3. This is a demo store: no payment is taken, nothing is delivered and no email is sent.</p>
+  <details class="credits">
+    <summary>Picture credits</summary>
+    <p>These pictures are 3D renders made for this project in Blender. They are not photographs, and the products are not on sale. The jars, labels, gift box, lantern, diffuser, candle holder, tealights and matches are our own models. The flowers, fruit, shells and other props below are 3D models by other artists on Sketchfab, used under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, resized and recoloured. Surface textures are from Poly Haven, CC0.</p>
+    <ul>
+      <li><a href="https://sketchfab.com/3d-models/73579baad5224296b17ce522e43d6ebc">Star Jasmine</a> by ffish.asia / floraZia.com</li>
+      <li><a href="https://sketchfab.com/3d-models/f23b8272cc874b5dae83bfc94dfb935c">Plumeria rubra</a> by zoufuxian</li>
+      <li><a href="https://sketchfab.com/3d-models/e5015b222a6949478d68bd6b38fc6ee0">Tangerine</a> by andree</li>
+      <li><a href="https://sketchfab.com/3d-models/7ef1158b735841f4a3f3ecf43aa87c97">Tangerine - Peeled</a> by James West</li>
+      <li><a href="https://sketchfab.com/3d-models/63e3afa5aaf84935bb9245d94bb79c7d">Mandarin Scan</a> by Franco Pizzani</li>
+      <li><a href="https://sketchfab.com/3d-models/0ecdce2705c649638c7d4d791899e1bd">Lemon Leaf</a> by YouniqueĪdeaStudio</li>
+      <li><a href="https://sketchfab.com/3d-models/0223e8e9df034fb7a0234e957051ff97">Pink Rose</a> by Lassi Kaukonen</li>
+      <li><a href="https://sketchfab.com/3d-models/74520e87c3ed46898668c83356dd9cfa">Red rose</a> by Lassi Kaukonen</li>
+      <li><a href="https://sketchfab.com/3d-models/829c589920cd4991bd563f383956ec4a">Dried Yellow Rose</a> by Erik</li>
+      <li><a href="https://sketchfab.com/3d-models/742a5f4a7bc84abe8d0c645cdb411cc8">Sea shell</a> by blenderboom</li>
+      <li><a href="https://sketchfab.com/3d-models/fc5a13eb995044d6bfb7eb2a628cede7">Murex Shell</a> by Loïc Norgeot</li>
+      <li><a href="https://sketchfab.com/3d-models/38531afd86434987b1a0bf5968fe001f">Fern</a> by evolveduk</li>
+      <li><a href="https://sketchfab.com/3d-models/585b09b796e745be960f80fdb6bcd4a0">Granite stone brown 02</a> by 3dhdscan</li>
+      <li><a href="https://sketchfab.com/3d-models/f635e9f788854a53ba2b3df034a27d0f">Old Book</a> by g.saintecatherine</li>
+      <li><a href="https://sketchfab.com/3d-models/2318ed5e22a2420a9ddaa914333f8fbf">Tailor&#x27;s Scissors</a> by shuvalov.di</li>
+    </ul>
+  </details>
+</footer>
+
+<dialog id="productDlg" aria-label="Product details"></dialog>
+<dialog id="cartDlg" class="drawer" aria-label="Your cart"></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script src="script.js"></script>
+</body>
+</html>

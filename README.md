@@ -5,8 +5,8 @@
 Assignment 3 of 3, Innovation and Entrepreneurship, Section C-10. Submitted to Professor Ali Masood.
 Group: Tuba Arooj, Rohma Asawar, Qurat-ul-Ain Javed, Mahnoor Zulfikar.
 
-- Live website: PASTE LIVE LINK HERE
-- Demo video: PASTE VIDEO LINK HERE
+- Live website: https://mano608.github.io/Warm-Evening-Storefront/
+- Demo video: https://drive.google.com/file/d/18uzNu9K9q6oIRBI51Gtp3LHeLt-ubGJe/view?usp=sharing
 
 ## The brand
 
